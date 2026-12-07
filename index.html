@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#be185d">
+<title>منيو مطبخ لوكا الكامل | LOKA KITCHEN</title>
+<meta name="description" content="أكل بيتي بطعم مميز: طبيخ، محاشي، طواجن، صواني عائلية، فراخ وبط حراري، أطباق جاهزة، حلويات، وخضار جاهز للحشو والتفريزات. توصيل القاهرة والشروق وبدر.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#be185d;--brand-soft:#fff1f7;--line:#f6cfe0;--ink:#1f1720;--muted:#6b5a63;--bg:#fffafc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);scroll-behavior:smooth}
+body{font-family:Cairo,system-ui,sans-serif;color:var(--ink);line-height:1.6;font-size:16px}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header.hero{background:var(--brand);color:#fff;padding:40px 0 32px}
+.brand{display:flex;flex-direction:column;gap:4px}
+.brand small{letter-spacing:.25em;font-weight:700;opacity:.85;font-size:13px}
+.brand h1{font-size:clamp(28px,6vw,44px);font-weight:900;line-height:1.2;text-wrap:balance}
+.brand p{font-size:18px;font-weight:600;opacity:.95}
+.hero .intro{margin-top:12px;max-width:680px;opacity:.92;text-wrap:pretty}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:24px}
+.fact{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column}
+.fact span{font-size:13px;opacity:.85}
+.fact b{font-size:17px}
+.fact a{text-decoration:none;direction:ltr;text-align:right}
+.note{margin-top:16px;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;font-size:15px}
+.note b{color:var(--brand)}
+nav.cats{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.cats .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+nav.cats a{flex:none;text-decoration:none;font-weight:700;font-size:14px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;white-space:nowrap}
+nav.cats a:hover,nav.cats a:focus-visible{background:var(--brand);color:#fff;border-color:var(--brand)}
+main{padding:24px 0 120px;display:flex;flex-direction:column;gap:40px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;border-bottom:3px solid var(--brand);padding-bottom:8px;margin-bottom:8px;scroll-margin-top:64px}
+.sec-head h2{font-size:24px;font-weight:900}
+.sec-head h2 em{font-style:normal;color:var(--brand)}
+.sec-head span{color:var(--muted);font-weight:700;font-size:14px;flex:none}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.pick{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.pick h3{font-size:17px;font-weight:800}
+.pick p{color:var(--muted);font-size:14px;flex:1}
+.pick .p{color:var(--brand);font-weight:900;font-size:20px}
+.item{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px dashed var(--line)}
+.num{flex:none;width:28px;height:28px;border-radius:50%;background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+.body{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.body h3{font-size:17px;font-weight:800}
+.body p{color:var(--muted);font-size:14px}
+.tag{align-self:flex-start;font-size:12px;font-weight:700;border-radius:6px;padding:1px 8px;margin-top:4px}
+.t-r{background:#ecfdf3;color:#166534}.t-c{background:#fff7ed;color:#9a3412}.t-d{background:#f1f5f9;color:#334155}.t-f{background:#eff6ff;color:#1e40af}
+.prices{flex:none;display:flex;flex-direction:column;gap:6px;align-items:flex-end}
+.price{display:flex;align-items:center;gap:8px}
+.price .lbl{font-size:13px;color:var(--muted)}
+.price .val{font-weight:900;color:var(--brand);white-space:nowrap}
+.add{border:1px solid var(--brand);background:#fff;color:var(--brand);font:inherit;font-weight:800;font-size:13px;border-radius:999px;padding:2px 12px;cursor:pointer}
+.add:hover,.add:focus-visible{background:var(--brand);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.step h3{font-size:17px;font-weight:800;color:var(--brand)}
+.step p{font-size:15px;text-wrap:pretty}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer}
+details p{margin-top:8px;color:var(--muted)}
+footer{background:var(--ink);color:#fff;text-align:center;padding:24px 16px 110px;font-size:14px}
+.cart-bar{position:fixed;inset-inline:0;bottom:0;z-index:30;background:#fff;border-top:2px solid var(--brand);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+.cart-bar .wrap{display:flex;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px}
+.cart-sum{flex:1;font-weight:700;font-size:15px}
+.cart-sum b{color:var(--brand)}
+.btn{background:var(--brand);color:#fff;border:0;font:inherit;font-weight:800;border-radius:999px;padding:10px 18px;cursor:pointer;text-decoration:none;white-space:nowrap}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+dialog{border:0;border-radius:18px;padding:0;width:min(520px,94vw);max-height:88vh;margin:auto}
+dialog::backdrop{background:rgba(31,23,32,.5)}
+.dlg{padding:20px;display:flex;flex-direction:column;gap:12px}
+.dlg h2{font-size:20px;font-weight:900}
+.line{display:flex;align-items:center;gap:8px;border-bottom:1px dashed var(--line);padding:8px 0}
+.line .n{flex:1;font-size:15px}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:#fff;font:inherit;font-weight:800;cursor:pointer}
+textarea{width:100%;font:inherit;border:1px solid var(--line);border-radius:12px;padding:10px;min-height:80px}
+label{font-weight:700;font-size:14px}
+.row{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:560px){.item{flex-wrap:wrap}.prices{width:100%;flex-direction:row;flex-wrap:wrap;justify-content:flex-end;padding-inline-start:40px}}
+@media print{nav.cats,.cart-bar,.add,footer{display:none}header.hero{background:#fff;color:var(--ink)}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <small>LOKA KITCHEN — مطبخ لوكا</small>
+      <h1>منيو مطبخ لوكا الكامل</h1>
+      <p>أكل بيتي ... بطعم مميز ودايمًا على ذوقك</p>
+    </div>
+    <p class="intro">تشكيلة متكاملة من الطبيخ البيتي، المحاشي، الطواجن، الصواني العائلية، الفراخ والبط الحراري، الأطباق الجاهزة، والحلويات، مع قسم خاص للخضار الجاهز للحشو والتفريزات.</p>
+    <div class="facts">
+      <div class="fact"><span>مناطق التوصيل</span><b>القاهرة والشروق وبدر</b></div>
+      <div class="fact"><span>ميعاد الحجز</span><b>قبلها بيوم (العزومات 48 ساعة)</b></div>
+      <div class="fact"><span>للطلب والاستفسار (واتساب)</span><b><a href="https://wa.me/201225318339">01225318339</a></b></div>
+    </div>
+    <p class="note"><b>ملاحظة التسوية:</b> أصناف الفراخ والبط الحراري والحمام والبانيه المتبل والمحاشي تصل جاهزة على التسوية، ويمكن طلبها مستوية وجاهزة للأكل بإضافة 30ج. باقي الأقسام تصل مستوية وجاهزة.</p>
+  </div>
+</header>
+
+<nav class="cats" aria-label="أقسام المنيو"><div class="wrap" id="nav"></div></nav>
+
+<main class="wrap">
+  <section aria-labelledby="picks-h">
+    <div class="sec-head"><h2 id="picks-h">ترشيحات لوكا الأكثر طلبًا</h2><span>4 أصناف مميزة</span></div>
+    <div class="picks">
+      <article class="pick"><h3>محشي ورق عنب - كيلو</h3><p>إضافة لحم مفروم للمحشي: السعر حسب اليوم</p><span class="p">190 ج</span></article>
+      <article class="pick"><h3>مكرونة بشاميل (لحمة/فراخ)</h3><p>حددي لحمة أو فراخ في الملاحظات</p><span class="p">350 ج</span></article>
+      <article class="pick"><h3>طاجن ورق عنب بالكوارع</h3><p>يصل مستويًا وساخنًا</p><span class="p">480 ج</span></article>
+      <article class="pick"><h3>بوكس 1</h3><p>سندوتش كفتة + سندوتش بانيه + عصير + سلطة ومخلل</p><span class="p">125 ج</span></article>
+    </div>
+  </section>
+
+  <div id="menu" style="display:flex;flex-direction:column;gap:40px"></div>
+
+  <section aria-labelledby="how-h">
+    <div class="sec-head"><h2 id="how-h">نظام الطلب والتوصيل</h2><span>4 خطوات بسيطة</span></div>
+    <div class="steps">
+      <div class="step"><h3>1. اختاري طلبك</h3><p>أضيفي الأصناف والأحجام المطلوبة وأرسليها عبر واتساب على رقم 01225318339.</p></div>
+      <div class="step"><h3>2. ميعاد الحجز</h3><p>الحجز قبل الاستلام بيوم على الأقل، وللعزومات قبلها بـ 48 ساعة.</p></div>
+      <div class="step"><h3>3. تأكيد بديبوزيت</h3><p>يتم تأكيد الحجز بديبوزيت (50%) لضمان التجهيز الطازج في الموعد.</p></div>
+      <div class="step"><h3>4. مناطق التوصيل</h3><p>توصيل سريع لكل مناطق القاهرة والشروق وبدر.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <div class="sec-head"><h2 id="faq-h">أسئلة شائعة</h2><span>3 أسئلة</span></div>
+    <details><summary>هل الأكل بيوصل مستوي ولا جاهز على التسوية؟</summary><p>أقسام الطبيخ، والطواجن، والأطباق الجاهزة، والسندوتشات والحواوشي، والبوكسات، والحلويات تصل مستوية وجاهزة للأكل. أما الفراخ والبط الحراري والحمام والبانيه والمحاشي فتصل جاهزة على التسوية، ويمكن طلب تسويتها بإضافة 30ج.</p></details>
+    <details><summary>الحجز بيكون قبلها بقد إيه؟</summary><p>الطلبات العادية يتم حجزها قبلها بيوم على الأقل، أما طلبات العزومات والمناسبات فيتم حجزها قبلها بـ 48 ساعة، ويتم تأكيد الحجز بديبوزيت.</p></details>
+    <details><summary>إيه هي مناطق التوصيل المتاحة؟</summary><p>التوصيل متاح لكل مناطق القاهرة بالإضافة إلى مدينة الشروق ومدينة بدر.</p></details>
+  </section>
+</main>
+
+<footer>مطبخ لوكا — واتساب: 01225318339</footer>
+
+<div class="cart-bar" role="region" aria-label="سلة الطلب">
+  <div class="wrap">
+    <div class="cart-sum" id="cartSum" aria-live="polite">السلة فاضية — أضيفي أصناف من المنيو</div>
+    <button class="btn" id="openCart" type="button">مراجعة الطلب</button>
+  </div>
+</div>
+
+<dialog id="cartDlg" aria-labelledby="cartTitle">
+  <div class="dlg">
+    <h2 id="cartTitle">طلبك</h2>
+    <div id="cartLines"></div>
+    <label for="notes">ملاحظات (الميعاد، العنوان، لحمة أو فراخ...)</label>
+    <textarea id="notes"></textarea>
+    <p id="cartTotal" style="font-weight:800"></p>
+    <div class="row">
+      <button class="btn ghost" type="button" id="closeCart">رجوع</button>
+      <button class="btn" type="button" id="sendWa">إرسال عبر واتساب</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+const S={r:"جاهز/مستوي",c:"جاهز على التسوية (+30 ج للتسوية)",d:"حسب سعر اليوم",f:"تجهيز طازج"};
+const plain=(sadah,meat)=>[["سادة",sadah],["باللحمة",meat]];
+const rice=(s,f)=>[["صغير",s],["عائلي",f]];
+const D="حسب سعر اليوم";
+const MENU=[
+["الطبيخ",[
+ ["ملوخية بالطشة","أكل بيتي طازج","r",[["سادة",50]]],
+ ["بامية بالصلصة","أكل بيتي طازج — سادة أو باللحمة","r",plain(60,200)],
+ ["بسلة بالجزر","أكل بيتي طازج — سادة أو باللحمة","r",plain(55,190)],
+ ["فاصوليا خضراء أو بيضاء","أكل بيتي طازج — سادة أو باللحمة","r",plain(55,190)],
+ ["لوبيا بالصلصة","أكل بيتي طازج — سادة أو باللحمة","r",plain(60,200)],
+ ["كوسة مطبوخة","أكل بيتي طازج — سادة أو باللحمة","r",plain(50,180)],
+ ["بطاطس بالصلصة","أكل بيتي طازج — سادة أو باللحمة","r",plain(45,170)],
+ ["تورلي مشكل","أكل بيتي طازج — سادة أو باللحمة","r",plain(60,200)],
+ ["كفتة أرز بالبطاطس","أكل بيتي طازج — باللحمة","r",[["باللحمة",250]]],
+ ["لحمة بالبصل","أكل بيتي طازج — باللحمة","r",[["باللحمة",420]]],
+ ["كباب حلة","أكل بيتي طازج — باللحمة","r",[["باللحمة",420]]]]],
+["الفراخ والبط الحراري",[
+ ["فراخ تتبيلة كيس حراري","متبلة وجاهزة على التسوية","c",[["كاملة",310]]],
+ ["فراخ ورق حراري تتبيلة لوكا","تتبيلة لوكا الخاصة","c",[["كاملة",330]]],
+ ["فراخ ورق حراري تندوري","تتبيلة تندوري مميزة","c",[["كاملة",350]]],
+ ["بطة تتبيلة لوكا بالورق الحراري","تتبيلة لوكا الخاصة للبط","c",[["كاملة",710]]]]],
+["الحمام والفراخ",[
+ ["حمام بالفريك (2 حمامة)","محشي فريك بيتي","c",[["جوز (2 حمامة)",390]]],
+ ["حمامة واحدة بالفريك","محشية فريك بيتي","c",[["1 حمامة",200]]],
+ ["حمام بالأرز (2 حمامة)","محشي أرز متبل","c",[["جوز (2 حمامة)",370]]],
+ ["فراخ بالفريك (فرخة كاملة)","فرخة محشية فريك","c",[["فرخة كاملة",370]]]]],
+["البانيه المتبل",[
+ ["بانيه متبل (كلاسيك)","متبل وجاهز على التسوية","c",[["كيلو",280]]],
+ ["بانيه زبادي ومستردة","تتبيلة الزبادي والمستردة","c",[["كيلو",320]]],
+ ["بانيه تندوري","تتبيلة تندوري","c",[["كيلو",330]]]]],
+["الأسماك",[
+ ["بلطي (مشوي / مقلي)","السعر حسب سعر اليوم","d",[[D,null]]],
+ ["بوري (مشوي / سنجاري)","السعر حسب سعر اليوم","d",[[D,null]]],
+ ["فيليه قشر بياض","السعر حسب سعر اليوم","d",[[D,null]]],
+ ["جمبري (مشوي / مقلي / طاجن)","السعر حسب سعر اليوم","d",[[D,null]]],
+ ["سبيط / كالماري","السعر حسب سعر اليوم","d",[[D,null]]],
+ ["طاجن أو شوربة سي فود","السعر حسب سعر اليوم","d",[[D,null]]]]],
+["المحاشي",[
+ ["محشي كرنب - كيلو","إضافة لحم مفروم للمحشي: السعر حسب اليوم","c",[["كيلو",170]]],
+ ["محشي ورق عنب - كيلو","إضافة لحم مفروم للمحشي: السعر حسب اليوم","c",[["كيلو",190]]],
+ ["محشي مشكل - كيلو","إضافة لحم مفروم للمحشي: السعر حسب اليوم","c",[["كيلو",165]]],
+ ["محشي كوسة / فلفل / باذنجان - كيلو","إضافة لحم مفروم للمحشي: السعر حسب اليوم","c",[["كيلو",140]]],
+ ["ممبار (عادي / بوبس) - كيلو","منظف ومحشي وجاهز","c",[["كيلو",280]]],
+ ["شوربة محشي (عادي / سبايسي)","شوربة تسوية المحشي","r",[["طلب",35]]]]],
+["الصواني العائلية",[
+ ["مكرونة بشاميل (لحمة / فراخ)","حددي لحمة أو فراخ في الملاحظات","r",[["صينية",350]]],
+ ["رقاق أو جلاش باللحمة","صينية عائلية باللحمة المفرومة","r",[["صينية",320]]],
+ ["كوسة بالبشاميل واللحمة","صينية عائلية","r",[["صينية",250]]],
+ ["مسقعة باللحمة المفرومة","صينية مسقعة بيتي","r",[["صينية",270]]],
+ ["صينية بطاطس بالفراخ","صينية عائلية","r",[["صينية",360]]]]],
+["الطواجن",[
+ ["طاجن لحمة بالبصل","يصل مستويًا وساخنًا","r",[["طاجن",420]]],
+ ["طاجن عكاوي (بصل / خضار)","يصل مستويًا وساخنًا","r",[["طاجن",450]]],
+ ["طاجن ورق عنب بالكوارع","يصل مستويًا وساخنًا","r",[["طاجن",480]]],
+ ["طاجن حمام بالفريك (2 حمامة)","يصل مستويًا وساخنًا","r",[["طاجن",415]]],
+ ["طاجن بامية باللحمة","يصل مستويًا وساخنًا","r",[["طاجن",340]]],
+ ["طاجن بسلة بالجزر باللحمة","يصل مستويًا وساخنًا","r",[["طاجن",340]]],
+ ["طاجن فريك بالكبد والقوانص","يصل مستويًا وساخنًا","r",[["طاجن",220]]],
+ ["طاجن فريك باللحمة","يصل مستويًا وساخنًا","r",[["طاجن",380]]],
+ ["طاجن كوارع بالصلصة في الفرن + أرز بالشعرية","يصل مستويًا وساخنًا","r",[["طاجن + أرز",420]]],
+ ["فتة كوارع (شوربة - فتة - خل وثوم)","وجبة متكاملة","r",[["طلب",420]]]]],
+["أطباق شعبية وشتوية",[
+ ["كشري بيتي","أطباق شعبية وشتوية","r",[["طبق",40]]],
+ ["كشري إسكندراني","بالعدس الأصفر","r",[["طبق",60]]],
+ ["طاجن أرز معمر سادة","طاجن فرن فلاحي","r",[["سادة",95]]],
+ ["طاجن أرز معمر فراخ","طاجن فرن بالفراخ","r",[["فراخ",160]]],
+ ["طاجن أرز معمر لحمة","طاجن فرن باللحمة","r",[["لحمة",230]]],
+ ["طبق ملوخية","ملوخية بيتي طازجة","r",[["طبق",50]]],
+ ["طبق بامية ويكا","ويكا صعيدي بيتي","r",[["طبق",65]]]]],
+["الأطباق الجاهزة",[
+ ["طبق ربع فرخة مشوية (أرز + سلطة)","وجبة فردية جاهزة","r",[["طبق",85]]],
+ ["طبق مكرونة وبانيه (مع سلطة)","وجبة فردية جاهزة","r",[["طبق",65]]],
+ ["طبق كفتة (مكرونة محمرة + طحينة)","وجبة فردية جاهزة","r",[["طبق",85]]],
+ ["طبق كفتة داوود باشا (أرز بالشعرية)","وجبة فردية جاهزة","r",[["طبق",85]]],
+ ["طبق محشي مشكل (طاجن وسط)","وجبة فردية جاهزة","r",[["طبق",70]]],
+ ["طبق محشي مشكل (مع ملوخية)","وجبة فردية جاهزة","r",[["طبق",70]]],
+ ["طبق محشي وبانيه","وجبة فردية جاهزة","r",[["طبق",95]]],
+ ["طبق محشي وربع فرخة","وجبة فردية جاهزة","r",[["طبق",115]]],
+ ["طبق كبدة إسكندراني (مكرونة + طحينة)","وجبة فردية جاهزة","r",[["طبق",70]]],
+ ["طبق سجق ومكرونة + طحينة","وجبة فردية جاهزة","r",[["طبق",70]]],
+ ["طبق مسقعة باللحم (عيش وجرجير)","وجبة فردية جاهزة","r",[["طبق",70]]],
+ ["طبق شيش طاووق (مكرونة + سلطة)","وجبة فردية جاهزة","r",[["طبق",85]]],
+ ["طبق مكرونة + 3 قطع بانيه (سلطة)","وجبة فردية جاهزة","r",[["طبق",85]]]]],
+["أطباق الأرز",[
+ ["أرز أبيض","اختاري الحجم: صغير أو عائلي","r",rice(25,55)],
+ ["أرز شعرية","اختاري الحجم: صغير أو عائلي","r",rice(30,60)],
+ ["أرز حبة وحبة","اختاري الحجم: صغير أو عائلي","r",rice(30,60)],
+ ["أرز صيادية","اختاري الحجم: صغير أو عائلي","r",rice(35,70)],
+ ["أرز أصفر","اختاري الحجم: صغير أو عائلي","r",rice(35,70)],
+ ["أرز بالخضار","اختاري الحجم: صغير أو عائلي","r",rice(40,80)],
+ ["أرز بسمتي","اختاري الحجم: صغير أو عائلي","r",rice(45,100)],
+ ["أرز بالخلطة والمكسرات","اختاري الحجم: صغير أو عائلي","r",rice(50,100)],
+ ["أرز بالكبدة والقوانص","اختاري الحجم: صغير أو عائلي","r",rice(75,150)]]],
+["السندوتشات والحواوشي",[
+ ["ساندوتش كفتة","سلطة + طحينة","r",[["ساندوتش",50]]],
+ ["ساندوتش بانيه","مايونيز + مخلل","r",[["ساندوتش",50]]],
+ ["ساندوتش شيش طاووق","طماطم مخلل","r",[["ساندوتش",50]]],
+ ["ساندوتش كبدة إسكندراني","بالطحينة","r",[["ساندوتش",50]]],
+ ["ساندوتش سجق","بالطحينة","r",[["ساندوتش",50]]],
+ ["حواوشي بيتي","رغيف + طحينة + مخلل","r",[["رغيف",70]]]]],
+["البوكسات والإضافات",[
+ ["بوكس 1","سندوتش كفتة + سندوتش بانيه + عصير + سلطة ومخلل","r",[["بوكس",125]]],
+ ["بوكس 2","سندوتش شيش + سندوتش كفتة + عصير + بطاطس ومخلل","r",[["بوكس",135]]],
+ ["إضافة: طماطم مخللة","قسم الإضافات","r",[["طبق",15]]],
+ ["إضافة: باذنجان مخلل","قسم الإضافات","r",[["طبق",15]]],
+ ["إضافة: سلطة","قسم الإضافات","r",[["طبق",15]]],
+ ["إضافة: طحينة","قسم الإضافات","r",[["طبق",15]]],
+ ["إضافة: بابا غنوج","قسم الإضافات","r",[["طبق",15]]]]],
+["الحلويات",[
+ ["أرز بلبن بيتي","حلويات بيتي طازجة","r",[["طبق",30]]],
+ ["أم علي","طاجن أم علي بالمكسرات","r",[["طاجن",45]]],
+ ["بسبوسة","بسبوسة بيتي بالسمن البلدي","r",[["طلب",75]]],
+ ["طاجن بطاطا فرن حلو","بطاطا بالفرن","r",[["طاجن",145]]],
+ ["طاجن بطاطا فرن بالبشاميل","بطاطا بالبشاميل الحلو","r",[["طاجن",160]]],
+ ["كب كيك كوكيز","حلويات بيتي","r",[["طلب",100]]]]],
+["خضار جاهز للحشو",[
+ ["كيلو بتنجان مقور","جاهز للحشو مباشرة","f",[["كيلو",45]]],
+ ["كيلو فلفل رومي مقور","جاهز للحشو مباشرة","f",[["كيلو",45]]],
+ ["كيلو فلفل حار مقور","جاهز للحشو مباشرة","f",[["كيلو",45]]],
+ ["كيلو فلفل ألوان مقور","جاهز للحشو مباشرة","f",[["كيلو",60]]],
+ ["كيلو بطاطس مقورة","جاهزة للحشو مباشرة","f",[["كيلو",65]]],
+ ["كيلو كوسة مقورة","جاهزة للحشو مباشرة","f",[["كيلو",50]]],
+ ["كيلو خلطة رز محشي","خلطة محشي جاهزة","f",[["كيلو",75]]],
+ ["طبق خضرة محشي","مغسولة ومقطعة","f",[["طبق",25]]],
+ ["كيلو كرنب","مسلوق ومقطع وجاهز للحشو","f",[["كيلو",65]]]]],
+["خضار وتفريزات وتجهيزات",[
+ ["كيلو خضار مشكل","جاهز للطبخ والتفريز","f",[["كيلو",60]]],
+ ["كيلو بامية متقطعة طبيخ","مقمعة وجاهزة","f",[["كيلو",95]]],
+ ["كيلو بامية متقطعة ويكا","مقطعة جاهزة","f",[["كيلو",90]]],
+ ["كيس ملوخية مخروطة","كيلو صافي 75 ج / نصف كيلو 40 ج","f",[["كيلو صافي",75],["نصف كيلو",40]]],
+ ["كيلو فاصوليا خضراء","متقطعة وجاهزة","f",[["كيلو",50]]],
+ ["كيلو جزر متقطع","جاهز للطبخ والتفريز","f",[["كيلو",35]]],
+ ["كيلو كوسة متقطعة","جاهزة للطبخ","f",[["كيلو",50]]],
+ ["كيلو بطاطس متقطعة","جاهزة للطبخ","f",[["كيلو",65]]],
+ ["كيلو فلفل ألوان متقطع","جاهز للطبخ","f",[["كيلو",60]]],
+ ["كيلو سبانخ متقطعة","مغسولة ومقطعة","f",[["كيلو",40]]],
+ ["كيلو بصل مفروم","جاهز للطبخ والتفريز","f",[["كيلو",50]]],
+ ["كيلو بصل متقطع","جاهز للطبخ","f",[["كيلو",50]]],
+ ["كيلو ثوم","مقشر وجاهز","f",[["كيلو",100]]],
+ ["برطمان هريسة (شطة فلفل أحمر)","تجهيزات بيتي","f",[["برطمان",50]]],
+ ["برطمان هريسة (شطة فلفل أخضر)","تجهيزات بيتي","f",[["برطمان",50]]],
+ ["برطمان خلطة السمك (المشوي / سنجاري)","تتبيلة جاهزة","f",[["برطمان",50]]],
+ ["برطمان خلطة السمك المقلي","تتبيلة جاهزة","f",[["برطمان",50]]],
+ ["شوربة عدس (عدس وشعرية وتوم)","تجهيزات بيتي","f",[["طلب",60]]],
+ ["شوربة لسان عصفور","تجهيزات بيتي","f",[["طلب",25]]],
+ ["شوربة مكرونة","تجهيزات بيتي","f",[["طلب",25]]],
+ ["صلصة مكرونة - طبخ اليوم","السعر حسب اليوم","f",[[D,null]]]]]
+];
+
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nav=document.getElementById("nav"),menu=document.getElementById("menu");
+let navHtml='<a href="#picks-h">الأكثر طلبًا</a>',html="";
+MENU.forEach(([title,items],si)=>{
+  const id="s"+(si+1);
+  navHtml+=`<a href="#${id}">${esc(title)}</a>`;
+  html+=`<section aria-labelledby="${id}"><div class="sec-head" id="${id}"><h2><em>${si+1}.</em> ${esc(title)}</h2><span>${items.length} صنف</span></div>`;
+  items.forEach(([name,desc,st,prices],ii)=>{
+    html+=`<article class="item"><span class="num" aria-hidden="true">${ii+1}</span><div class="body"><h3>${esc(name)}</h3><p>${esc(desc)}</p><span class="tag t-${st}">${S[st]}</span></div><div class="prices">`;
+    prices.forEach(([lbl,p],pi)=>{
+      const key=`${si}-${ii}-${pi}`;
+      html+=`<div class="price">${prices.length>1||p===null?`<span class="lbl">${esc(lbl)}</span>`:`<span class="lbl">(${esc(lbl)})</span>`}<span class="val">${p===null?"":p+" ج"}</span><button class="add" type="button" data-k="${key}" aria-label="أضيفي ${esc(name)} ${esc(lbl)} للطلب">أضيفي</button></div>`;
+    });
+    html+=`</div></article>`;
+  });
+  html+=`</section>`;
+});
+nav.innerHTML=navHtml;menu.innerHTML=html;
+
+const cart=new Map();
+const info=k=>{const[si,ii,pi]=k.split("-").map(Number);const it=MENU[si][1][ii];const[lbl,p]=it[3][pi];return{name:it[0],lbl,p,st:it[2]}};
+const total=()=>{let t=0,daily=false;cart.forEach((q,k)=>{const{p}=info(k);p===null?daily=true:t+=p*q});return{t,daily}};
+function render(){
+  const count=[...cart.values()].reduce((a,b)=>a+b,0);
+  const{t,daily}=total();
+  document.getElementById("cartSum").innerHTML=count?`${count} صنف — الإجمالي <b>${t} ج</b>${daily?" + أصناف حسب سعر اليوم":""}`:"السلة فاضية — أضيفي أصناف من المنيو";
+  const lines=document.getElementById("cartLines");
+  lines.innerHTML=count?[...cart].map(([k,q])=>{const{name,lbl,p}=info(k);return`<div class="line"><span class="n">${esc(name)} — ${esc(lbl)}${p!==null?` (${p} ج)`:""}</span><div class="qty"><button type="button" data-d="${k}" aria-label="تقليل">-</button><span>${q}</span><button type="button" data-i="${k}" aria-label="زيادة">+</button></div></div>`}).join(""):"<p>لسه ما ضفتيش أصناف.</p>";
+  document.getElementById("cartTotal").textContent=count?`الإجمالي: ${t} ج${daily?" + أصناف حسب سعر اليوم":""}`:"";
+}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.k){cart.set(b.dataset.k,(cart.get(b.dataset.k)||0)+1);render();}
+  if(b.dataset.i){cart.set(b.dataset.i,cart.get(b.dataset.i)+1);render();}
+  if(b.dataset.d){const q=cart.get(b.dataset.d)-1;q>0?cart.set(b.dataset.d,q):cart.delete(b.dataset.d);render();}
+});
+const dlg=document.getElementById("cartDlg");
+document.getElementById("openCart").onclick=()=>{render();dlg.showModal()};
+document.getElementById("closeCart").onclick=()=>dlg.close();
+document.getElementById("sendWa").onclick=()=>{
+  let msg="أهلاً مطبخ لوكا، حابة أطلب:\n";
+  cart.forEach((q,k)=>{const{name,lbl,p}=info(k);msg+=`- ${name} (${lbl}) × ${q}${p!==null?` = ${p*q} ج`:""}\n`});
+  const{t,daily}=total();
+  if(cart.size)msg+=`الإجمالي: ${t} ج${daily?" + أصناف حسب سعر اليوم":""}\n`;
+  const n=document.getElementById("notes").value.trim();if(n)msg+=`ملاحظات: ${n}`;
+  window.open("https://wa.me/201225318339?text="+encodeURIComponent(msg),"_blank","noopener");
+};
+render();
+</script>
+</body>
+</html>
